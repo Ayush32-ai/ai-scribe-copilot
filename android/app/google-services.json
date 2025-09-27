@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663900766215",
+    "project_id": "attackcapital",
+    "storage_bucket": "attackcapital.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663900766215:android:604d2133819bb4c24b2aa2",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4toPs2iiPbv1w5WoQZuboDTs4GL511R0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

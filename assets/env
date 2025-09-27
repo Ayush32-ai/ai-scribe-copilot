@@ -1,0 +1,3 @@
+BASE_URL=https://app.scribehealth.ai/api
+BACKEND_URL=https://medinote-backend-staging-616605604904.us-central1.run.app/api
+AUTH_TOKEN=your_auth_token_here
